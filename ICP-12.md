@@ -58,3 +58,60 @@ Reset password activity.
 ![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/five.PNG)
 
 
+
+### SQLite
+
+
+SQLite is an open source embedded database.
+
+
+Employee Activity 
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/Employee%20activity.PNG)
+
+
+Employer Activity
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/Employer%20activity.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/employee_add.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/Updated%20employee%20details.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/deleted%20employee%20details.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/search_employee.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/employer_add.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/Details%20for%20employer.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/Search%20details.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/Update.PNG)
+
+
+
+![](https://github.com/saismaran33/Web-Cloud-Mobile-Programming/blob/master/Android_ICP_12/Documentation/delete.PNG)
+
+
